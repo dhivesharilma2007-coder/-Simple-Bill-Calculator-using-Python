@@ -1,0 +1,14 @@
+This project implements a simple bill calculator in Python that
+computes the final amount a customer needs to pay based on the
+price and quantity of items purchased, along with applicable 
+tax and discount. The program prompts the user to enter the 
+price of an item, the number of items, the tax percentage, 
+and the discount percentage. It then uses basic arithmetic 
+operations to calculate the subtotal, tax amount, discount 
+amount, and the total bill amount.
+The purpose of this project is to apply 
+fundamental Python concepts such as input and output operations,
+use of arithmetic operators, and simple logical flow.
+By simulating a real-life billing process, 
+this program helps strengthen basic Python programming 
+skills and demonstrates how Python can be used to solve everyday calculation tasks.
